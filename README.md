@@ -2,7 +2,7 @@
 
 A **Battle Brothers** mod (made for **[Reforged](https://github.com/Battle-Modders/mod-reforged)**) that lets your company grow beyond 20 brothers.
 
-<img width="2139" height="1576" alt="Character screen with two reserve rows" src="https://github.com/user-attachments/assets/3e1d1768-b956-4de3-92f0-76b97804ad86" />
+<img width="2004" height="1536" alt="image" src="https://github.com/user-attachments/assets/454e7551-21c4-4a96-8cd6-8a3d0bea7724" />
 
 ---
 
