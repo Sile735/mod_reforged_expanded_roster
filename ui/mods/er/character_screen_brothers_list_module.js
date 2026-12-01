@@ -4,6 +4,19 @@
 {
     var ER_FORMATION_SLOTS = 36;
     var ER_FIRST_RESERVE_SLOT = 18;
+    var ER_VANILLA_RESERVE_MAX = 9;   // ::ER.VanillaRoster.ReserveMax
+
+    // Most brothers allowed in reserve: 9 with the Vanilla Roster mod option, otherwise every reserve slot
+    var getReserveMax = function ()
+    {
+        try
+        {
+            if (MSU.getSettingValue("mod_ER", "VanillaRoster") === true)
+                return ER_VANILLA_RESERVE_MAX;
+        }
+        catch (e) {}
+        return ER_FORMATION_SLOTS - ER_FIRST_RESERVE_SLOT;
+    };
 
     // Replaces vanilla's createBrotherSlots, which hardcodes 27 slots
     CharacterScreenBrothersListModule.prototype.createBrotherSlots = function (_parentDiv)
@@ -42,6 +55,19 @@
             if (self.mNumActive >= self.mNumActiveMax && fromReserve && !toReserve && dropSlotEmpty)
             {
                 return false;
+            }
+
+            // number in reserve is limited (only matters when moving a brother from battle to an empty reserve slot)
+            if (!fromReserve && toReserve && dropSlotEmpty)
+            {
+                var inReserve = 0;
+                for (var r = ER_FIRST_RESERVE_SLOT; r < ER_FORMATION_SLOTS; ++r)
+                {
+                    if (self.mSlots[r].data('child') != null)
+                        ++inReserve;
+                }
+                if (inReserve >= getReserveMax())
+                    return false;
             }
 
             // always keep at least 1 in formation

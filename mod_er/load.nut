@@ -1,5 +1,9 @@
+// Vanilla Roster mod option (needs ::ER.Mod, so it is set up before the hooks that use it)
+::include("mod_er/vanilla_roster.nut");
+
 // Squirrel hooks
 ::include("mod_er/hooks/asset_manager.nut");
+::include("mod_er/hooks/settings_screen.nut");
 
 // UI: the character screen gets 36 formation slots (two rows of reserves) and a matching background
 local function registerJS( _file )

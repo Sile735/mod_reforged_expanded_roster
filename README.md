@@ -14,6 +14,16 @@ A **Battle Brothers** mod (made for **[Reforged](https://github.com/Battle-Modde
 - Redrawn character screen background with room for the extra row
 - Does **not** change the limits of special origins such as Lone Wolf
 
+### Vanilla Roster option
+
+In **Mod Options → Expanded Roster** you can tick **Vanilla Roster** to play with the base game limits again:
+
+- **20 brothers** at most, with **no more than 9 in reserve**
+- Both reserve rows stay open, so you can still sort your 9 reserves across all 18 slots
+- Origins with their own limit keep it
+- The option can only be turned on while your company already fits these limits – otherwise the checkbox is grayed out and its tooltip tells you why
+- Turning it off is always possible
+
 ---
 
 ## Requirements
@@ -32,6 +42,11 @@ The mod is **safe to add to or remove from an existing savegame**.
 ---
 
 ## Changelog
+
+**0.3.0**
+- New mod option **Vanilla Roster**: 20 brothers with at most 9 in reserve, both reserve rows still usable for sorting
+- The option is grayed out while your company has too many brothers or too many in reserve
+- A save that breaks the limits turns the option off when loaded
 
 **0.2.0**
 - New, cleaner character screen background (thanks to the community member who redrew it) and matching position of the stats panel
