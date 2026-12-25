@@ -12,7 +12,7 @@ A **Battle Brothers** mod (made for **[Reforged](https://github.com/Battle-Modde
 - **Second row of reserve slots** on the character screen: 18 battle formation slots + **18 reserve slots** (vanilla: 9 reserves)
 - The **number of brothers in battle is unchanged** – the extra brothers wait in reserve
 - Redrawn character screen background with room for the extra row
-- Does **not** change the limits of special origins such as Lone Wolf
+- Does **not** change the limits of origins that have their own, such as Lone Wolf, Peasant Militia or Men at Arms
 
 ### Vanilla Roster option
 
@@ -42,6 +42,9 @@ The mod is **safe to add to or remove from an existing savegame**.
 ---
 
 ## Changelog
+
+**0.3.1**
+- Origins with their own roster limit (Lone Wolf, Peasant Militia, Men at Arms ...) keep it: before, it became 30 (or 20 with Vanilla Roster) as soon as a follower was hired or an ambition or oath changed. Saves that went over the origin's limit keep everyone, but cannot hire until they are back under it
 
 **0.3.0**
 - New mod option **Vanilla Roster**: 20 brothers with at most 9 in reserve, both reserve rows still usable for sorting

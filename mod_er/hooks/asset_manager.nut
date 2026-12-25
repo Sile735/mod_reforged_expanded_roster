@@ -5,11 +5,15 @@
 ::ER.HookMod.hook("scripts/states/world/asset_manager", function(q) {
 	q.m.BrothersMax = ::ER.RosterMax;
 
-	// Vanilla resets BrothersMax to 20 when a new campaign starts
+	// Vanilla's resetToDefaults sets BrothersMax to 20 and then lets the origin set its own limit (Origin.onInit).
+	// It runs at the start of a campaign and again whenever followers, ambitions or oaths change.
+	// Only the vanilla 20 becomes this mod's 30: a limit the origin set (Lone Wolf, Peasant Militia, Men at Arms ...)
+	// stays as it is.
 	q.resetToDefaults = @(__original) { function resetToDefaults()
 	{
 		__original();
-		this.m.BrothersMax = ::ER.RosterMax;
+		if (this.m.BrothersMax == ::ER.VanillaRoster.RosterMax)
+			this.m.BrothersMax = ::ER.RosterMax;
 	}}.resetToDefaults;
 
 	// Vanilla Roster option: back to 20 (origin limits stay as they are). Hiring and events all ask this.
