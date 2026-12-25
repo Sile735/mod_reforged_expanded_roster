@@ -5,7 +5,7 @@
 ::ER <- {
 	ID = "mod_ER",
 	Name = "Expanded Roster",
-	Version = "0.3.0",	// keep in sync with the GitHub release tag
+	Version = "0.3.1",	// keep in sync with the GitHub release tag
 	GitHubURL = "https://github.com/Sile735/mod_reforged_expanded_roster",
 
 	RosterMax = 30,			// maximum number of brothers in the company (vanilla: 20)
